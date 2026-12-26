@@ -31,6 +31,13 @@ At equal sample counts, guiding reduced perceptual error (HDR-FLIP) by **9.79% o
     </td>
   </tr>
   <tr>
+    <td width="32%"><a href="https://github.com/IsaGeriler/Skyfire-Uprising-Level-2/tree/master"><img src="https://github.com/IsaGeriler/Skyfire-Uprising-Level-2/blob/master/images/warehouse.png" width="100%" alt="Volumetric lighting in the Level 2 warehouse in Skyfire Uprising"></a></td>
+    <td>
+      <strong><a href="https://github.com/IsaGeriler/Skyfire-Uprising-Level-2/tree/master">Skyfire Uprising</a> · Unreal Engine 5.4</strong><br>
+      I led the team of six who built Level 2. I combined four Gerstner waves in HLSL and gave Niagara rain and surface wetness separate timelines so the dock stays wet after the rain stops. <a href="https://github.com/IsaGeriler/Skyfire-Uprising-Level-2/blob/master/README.md">See the material graphs and gameplay effects</a>.
+    </td>
+  </tr>
+  <tr>
     <td width="32%"><a href="https://github.com/IsaGeriler/WM9M4AssignmentRasterizer5749205"><img src="assets/Scene3.png" width="100%" alt="A helix of 1,600 cubes and spheres in the rasterizer benchmark"></a></td>
     <td>
       <strong><a href="https://github.com/IsaGeriler/WM9M4AssignmentRasterizer5749205">Multithreaded CPU rasterizer</a></strong><br>
