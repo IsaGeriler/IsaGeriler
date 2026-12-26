@@ -1,6 +1,6 @@
 # Hi, I'm Isa Geriler 👋
 
-I'm a **C++ graphics programmer** based in Leamington Spa, UK. I graduated from the University of Warwick with an **MSc in Games Engineering (Distinction)**. I build renderers and games. My favourite part is figuring out why an image looks wrong or a frame takes too long to draw. **I'm looking for graduate and junior roles in graphics, rendering and engine programming across the UK.**
+I'm a **software engineer specialising in C++ and graphics programming** based in Leamington Spa, UK. I graduated from the University of Warwick with an **MSc in Games Engineering (Distinction)**. I build renderers and games. My favourite part is figuring out why an image looks wrong or a frame takes too long to draw. **I'm looking for graduate and junior software engineering roles across the UK, with a particular interest in C++, graphics, rendering and game engine development.**
 
 [**Portfolio**](https://isageriler.github.io/) · [**CV (PDF)**](assets/CV-IsaGeriler.pdf) · [**LinkedIn**](https://www.linkedin.com/in/isa-geriler/) · [**Email**](mailto:gerilerisaberk@gmail.com)
 
